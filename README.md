@@ -1,6 +1,6 @@
 # Mohamed Fathi
 
-AI engineer in UAE banking, based in Abu Dhabi. I build LLM agents and the checks around them: guardrails, human approval and testing.
+AI engineer based in Abu Dhabi. I build LLM agents and the checks around them: guardrails, human approval and testing.
 
 **Agents and LLMs:** LangGraph, MCP tool servers, RAG, prompt and regression testing  
 **Backend:** Python (FastAPI), TypeScript (NestJS), React  
